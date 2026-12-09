@@ -19,7 +19,7 @@ addSbtPlugin("org.scalablytyped.converter" % "sbt-converter" % "1.0.0-beta45")
 addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.7.1") // sbt> dependencyUpdates
 
 // TEST COVERAGE - https://github.com/scoverage/sbt-scoverage
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 // PUBLISH
 libraryDependencies ++= {
