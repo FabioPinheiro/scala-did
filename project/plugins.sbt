@@ -41,5 +41,5 @@ addSbtPlugin("org.typelevel" % "laika-sbt" % "1.3.2") // https://typelevel.org/L
 addSbtPlugin("com.github.sbt" % "sbt-unidoc" % "0.6.1") // https://github.com/sbt/sbt-unidoc
 
 // ScalaPB for did:prism
-addSbtPlugin("com.thesamet" % "sbt-protoc" % "1.0.8")
+addSbtPlugin("com.thesamet" % "sbt-protoc" % "1.1.0")
 libraryDependencies += "com.thesamet.scalapb" %% "compilerplugin" % "0.11.21"
